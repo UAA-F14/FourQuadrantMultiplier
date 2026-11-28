@@ -1,56 +1,90 @@
 # Four Quadrant Multiplier
 
-A didactic board for triggering SCRs/thyristors — a phase-control firing circuit built for a power electronics course.
+Four Quadrant Multiplier is a project that implements a four-quadrant multiplier circuit using operational amplifiers. The design allows for the multiplication of two input signals, producing an output that can be used in various applications such as signal processing and modulation
 
 ## Directory structure
 ```
+
+
 ├── design
-│   ├── KicadDesign
-│   │   ├── Design.kicad_pcb
-│   │   ├── Design.kicad_pro
-│   │   ├── Design.kicad_sch
-│   └── Schematic.pdf
+│   ├── KicadLib
+│   ├── Output_Diff
+│   │   ├── exports
+│   │   │   ├── Output_Diff_3D.png
+│   │   │   ├── Output_Diff_schematic.pdf
+│   │   ├── Output_Diff.kicad_pcb
+│   │   ├── Output_Diff.kicad_pro
+│   │   ├── Output_Diff.kicad_sch
+│   ├── Output_SE
+│   │   ├── exports
+│   │   │   ├── Output_SE_3D.png
+│   │   │   ├── Output_SE_schematic.pdf
+│   │   ├── Output_SE.kicad_pcb
+│   │   ├── Output_SE.kicad_pro
+│   │   ├── Output_SE.kicad_sch
+│   └── Xport.py
 ├── doc
-│   ├── AC
-│   ├── ConfigAC.tex
-│   ├── Examen1.pdf
-│   ├── Examen1.tex
-│   └── Tarjeta didáctica de control para tiristores.pdf
 ├── README.md
-├── src
-│   └── render.png
-├── sim
-│   └── SCR.asc
+└── src
+
+
 ```
+- `Output_SE.kicad_sch` / `.kicad_pcb` / `.kicad_pro` — KiCad design for single-ended output
+- `Output_Diff.kicad_sch` / `.kicad_pcb` / `.kicad_pro` — KiCad design for differential output
+- `Xport.py` — Python script for exporting KiCad files to images and PDFs
 
 
 
 # Output Single Ended
 
-<table>
-<tr>
-<td><img src="design/Output_SE/exports/Output_SE_schematic.png" width="280" alt="KiCad schematic"><br><sub>KiCad — schematic</sub></td>
-<td><img src="design/Output_SE/exports/Output_SE_3D.png" width="280" alt="KiCad PCB 3D render"><br><sub>KiCad — PCB 3D render</sub></td>
-<td><img src="design/Output_SE/exports/Output_SE_top.svg" width="280" alt="Top copper routing"><br><sub>KiCad — top copper routing</sub></td>
-</tr>
-</table>
-<p align="center">
-  <img src="design/Output_SE/exports/Output_SE_schematic.png" width="280">
-  <img src="design/Output_SE/exports/Output_SE_3D.png" width="280">
-  <img src="design/Output_SE/exports/Output_SE_top.svg" width="280">
-</p>
 
+<table>
+  <tr>
+    <th align="center">Schematic Render</th>
+    <th align="center">PCB 3D Render</th>
+    <th align="center">Top Copper</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="design/Output_SE/exports/Output_SE_schematic.png" width="280" alt="KiCad schematic">
+    </td>
+    <td align="center">
+      <img src="design/Output_SE/exports/Output_SE_3D.png" width="280" alt="KiCad PCB 3D render">
+    </td>
+    <td align="center">
+      <img src="design/Output_SE/exports/Output_SE_top.svg" width="280" alt="Top copper routing">
+    </td>
+  </tr>
+</table>
 
 # Output Differential
 
 
-## Files
+<table>
+  <tr>
+    <th align="center">Schematic Render</th>
+    <th align="center">PCB 3D Render</th>
+    <th align="center">Top Copper</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="design/Output_Diff/exports/Output_Diff_schematic.png" width="280" alt="KiCad schematic">
+    </td>
+    <td align="center">
+      <img src="design/Output_Diff/exports/Output_Diff_3D.png" width="280" alt="KiCad PCB 3D render">
+    </td>
+    <td align="center">
+      <img src="design/Output_Diff/exports/Output_Diff_top.svg" width="280" alt="Top copper routing">
+    </td>
+  </tr>
+</table>
+
 
 ## Credit
 Built as coursework with 
-- [DasReyxr](https://github.com/DasReyxr) 
-- [Kevin Lara](https://github.com/Gyonyu) 
-- [Iker Garcia](https://github.com/IKGB105)
+- [Das Reyes (DasReyxr)](https://github.com/DasReyxr) 
+- [Kevin Lara (Gyonyu)](https://github.com/Gyonyu) 
+- [Iker Garcia (IKGB105)](https://github.com/IKGB105)
 
 
 ## Template
@@ -61,4 +95,3 @@ mkdir code design doc scripts sim src
 ```
 tree >> README.md
 ```
-
