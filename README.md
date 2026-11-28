@@ -2,37 +2,6 @@
 
 Four Quadrant Multiplier is a project that implements a four-quadrant multiplier circuit using operational amplifiers. The design allows for the multiplication of two input signals, producing an output that can be used in various applications such as signal processing and modulation
 
-## Directory structure
-```
-├── design
-│   ├── KicadLib
-│   ├── Output_Diff
-│   │   ├── exports
-│   │   │   ├── Output_Diff_3D.png
-│   │   │   ├── Output_Diff_schematic.pdf
-│   │   ├── Output_Diff.kicad_pcb
-│   │   ├── Output_Diff.kicad_pro
-│   │   ├── Output_Diff.kicad_sch
-│   ├── Output_SE
-│   │   ├── exports
-│   │   │   ├── Output_SE_3D.png
-│   │   │   ├── Output_SE_schematic.pdf
-│   │   ├── Output_SE.kicad_pcb
-│   │   ├── Output_SE.kicad_pro
-│   │   ├── Output_SE.kicad_sch
-│   └── Xport.py
-├── doc
-├── README.md
-└── src
-
-
-```
-- `Output_SE.kicad_sch` / `.kicad_pcb` / `.kicad_pro` — KiCad design for single-ended output
-- `Output_Diff.kicad_sch` / `.kicad_pcb` / `.kicad_pro` — KiCad design for differential output
-- `Xport.py` — Python script for exporting KiCad files to images and PDFs
-
-
-
 # Output Single Ended
 
 
@@ -76,6 +45,36 @@ Four Quadrant Multiplier is a project that implements a four-quadrant multiplier
     </td>
   </tr>
 </table>
+
+
+## Directory structure
+```
+├── design
+│   ├── KicadLib
+│   ├── Output_Diff
+│   │   ├── exports
+│   │   │   ├── Output_Diff_3D.png
+│   │   │   ├── Output_Diff_schematic.pdf
+│   │   ├── Output_Diff.kicad_pcb
+│   │   ├── Output_Diff.kicad_pro
+│   │   ├── Output_Diff.kicad_sch
+│   ├── Output_SE
+│   │   ├── exports
+│   │   │   ├── Output_SE_3D.png
+│   │   │   ├── Output_SE_schematic.pdf
+│   │   ├── Output_SE.kicad_pcb
+│   │   ├── Output_SE.kicad_pro
+│   │   ├── Output_SE.kicad_sch
+│   └── Xport.py
+├── doc
+├── README.md
+└── src
+
+
+```
+- `Output_SE.kicad_sch` / `.kicad_pcb` / `.kicad_pro` — KiCad design for single-ended output
+- `Output_Diff.kicad_sch` / `.kicad_pcb` / `.kicad_pro` — KiCad design for differential output
+- `Xport.py` — Python script for exporting KiCad files to images and PDFs
 
 
 ## Credit
