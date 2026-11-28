@@ -4,9 +4,6 @@ Four Quadrant Multiplier is a project that implements a four-quadrant multiplier
 
 # Output Single Ended
 
-
-asdasdsadsad
-
 <table>
   <tr>
     <th align="center">Schematic Render</th>
