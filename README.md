@@ -29,11 +29,16 @@ A didactic board for triggering SCRs/thyristors — a phase-control firing circu
 
 <table>
 <tr>
-<td><img src="design/Output_SE/exports//Output_SE_schematic.png" width="280" alt="KiCad schematic"><br><sub>KiCad — schematic</sub></td>
+<td><img src="design/Output_SE/exports/Output_SE_schematic.png" width="280" alt="KiCad schematic"><br><sub>KiCad — schematic</sub></td>
 <td><img src="design/Output_SE/exports/Output_SE_3D.png" width="280" alt="KiCad PCB 3D render"><br><sub>KiCad — PCB 3D render</sub></td>
 <td><img src="design/Output_SE/exports/Output_SE_top.svg" width="280" alt="Top copper routing"><br><sub>KiCad — top copper routing</sub></td>
 </tr>
 </table>
+<p align="center">
+  <img src="design/Output_SE/exports/Output_SE_schematic.png" width="280">
+  <img src="design/Output_SE/exports/Output_SE_3D.png" width="280">
+  <img src="design/Output_SE/exports/Output_SE_top.svg" width="280">
+</p>
 
 
 # Output Differential
