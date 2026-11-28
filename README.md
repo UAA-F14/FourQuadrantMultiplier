@@ -4,8 +4,6 @@ Four Quadrant Multiplier is a project that implements a four-quadrant multiplier
 
 ## Directory structure
 ```
-
-
 ├── design
 │   ├── KicadLib
 │   ├── Output_Diff
